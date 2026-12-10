@@ -6,3 +6,4 @@ Bu depo, Python programlama dili ve mühendislik alanında karşılaştığım t
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 10.12.2026 | Python'da SciPy Kütüphanesi ile Optimizasyon | [Notu incele](optimizasyon/scipy-optimizasyon.md) |
