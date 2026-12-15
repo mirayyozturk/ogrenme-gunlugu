@@ -6,3 +6,4 @@ Bu günlükte yeni öğrendiğim konuları kısa notlar hâlinde topluyorum. Her
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 15.12.2026 | SciPy ile karma tamsayılı doğrusal programlama | [scipy/scipy-milp.md](scipy/scipy-milp.md) |
